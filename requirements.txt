@@ -1,0 +1,8 @@
+# Pillow must be built with raqm support for Arabic text shaping.
+# Check: python -c "from PIL import features; print(features.check('raqm'))"
+Pillow>=10.2
+numpy>=1.26
+# Only needed for src/cutout.py (background removal).
+rembg>=2.0
+# Only needed for the QR strip in src/carousel.py.
+qrcode[pil]>=7.4

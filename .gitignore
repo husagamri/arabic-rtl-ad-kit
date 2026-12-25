@@ -1,0 +1,19 @@
+# Generated output (slides, reel frames) — rebuild from the config.
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local assets (fonts, photos, logos) are supplied by each user
+# and are not part of the repo.
+fonts/
+assets/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

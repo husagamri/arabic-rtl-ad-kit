@@ -1,0 +1,112 @@
+{
+  "brand_name": "Example Brand",
+  "fonts": {
+    "body": "fonts/Body.ttf",
+    "headline": "fonts/Headline.ttf",
+    "latin": "fonts/Latin.ttf"
+  },
+  "logo": "assets/logo.png",
+  "palette": {
+    "accent": [
+      176,
+      141,
+      87
+    ],
+    "black": [
+      15,
+      20,
+      15
+    ],
+    "cream": [
+      245,
+      239,
+      230
+    ],
+    "cream2": [
+      244,
+      232,
+      214
+    ],
+    "dark": [
+      43,
+      52,
+      40
+    ],
+    "teal": [
+      38,
+      132,
+      127
+    ],
+    "teal_dark": [
+      24,
+      92,
+      89
+    ],
+    "white": [
+      255,
+      255,
+      255
+    ]
+  },
+  "qr_links": [
+    {
+      "label": "Instagram",
+      "url": "https://example.com/instagram"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://example.com/facebook"
+    },
+    {
+      "label": "WhatsApp",
+      "url": "https://example.com/whatsapp"
+    }
+  ],
+  "slides": [
+    {
+      "headline": "بشرة موحدة وإشراق طبيعي؟",
+      "name": "hero",
+      "photo": "assets/hero-photo.jpg",
+      "sublines": [
+        "كريم Example يشتغل على التصبغات،",
+        "بيوحد لون البشرة ويرجع ليها إشراقها."
+      ],
+      "tagline": "بشرتك ما محتاجة تتغير، محتاجة تتوحد.",
+      "type": "hero"
+    },
+    {
+      "bullets": [
+        "• يعالج التصبغات",
+        "• يوحّد لون البشرة",
+        "• يرجع الإشراق الطبيعي"
+      ],
+      "headline": "كريم العناية اليومي",
+      "name": "packshot",
+      "product": "assets/product-cutout.png",
+      "qr_strip": true,
+      "type": "packshot"
+    },
+    {
+      "background": "teal",
+      "headline": "إشراق طبيعي",
+      "name": "benefit",
+      "product": "assets/product-cutout.png",
+      "subline": "خطوة بخطوة، من غير مبالغة",
+      "type": "benefit"
+    },
+    {
+      "background": "teal_dark",
+      "headline": "الاستمرارية هي السر.",
+      "name": "tagline",
+      "product": "assets/product-cutout.png",
+      "type": "tagline"
+    },
+    {
+      "footer": "Example Brand — عناية بالبشرة",
+      "headline": "تابعونا",
+      "name": "cta",
+      "subline": "كل جديد Example Brand أول بأول",
+      "type": "cta"
+    }
+  ]
+}
